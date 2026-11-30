@@ -2,7 +2,7 @@
 
 Dashboard de preços de terras rurais do Paraná com série histórica de 1998 a 2025, extraída automaticamente de publicações em PDF do SIPT/SEAB. Inclui mapa coroplético, busca de preços e classificação por categoria de terra.
 
-**🔗 [Acessar dashboard](https://avnergomes.github.io/precos-de-terras/)**
+**🔗 [Acessar dashboard](https://datageoparana.github.io/precos-de-terras/)**
 
 Parte do ecossistema **[Datageo Paraná](https://datageoparana.github.io)**.
 
@@ -71,7 +71,7 @@ precos-de-terras/
 
 ```bash
 # Clone
-git clone https://github.com/avnergomes/precos-de-terras.git
+git clone https://github.com/datageoparana/precos-de-terras.git
 cd precos-de-terras/dashboard
 
 # Instalar dependências
@@ -90,4 +90,4 @@ O pipeline opera em três etapas Python: `extract_pdfs.py` extrai o conteúdo te
 
 ## Licença
 
-Dados públicos. Dashboard desenvolvido por [Avner Gomes](https://avnergomes.github.io/portfolio/).
+Dados públicos. Dashboard em adoção pelo [IDR-Paraná](https://www.idrparana.pr.gov.br/).
