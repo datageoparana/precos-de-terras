@@ -161,7 +161,7 @@ export default function Footer({ metadata }) {
                   className="h-9 w-auto"
                 />
               </span>
-              <span className="text-[10px] opacity-80 group-hover:opacity-100 transition-opacity">Plataforma em adoção pelo IDR-Paraná</span>
+              <span className="text-[11px] group-hover:underline">Plataforma em adoção pelo IDR-Paraná</span>
             </a>
           </div>
         </div>
