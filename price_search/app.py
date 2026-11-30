@@ -1,4 +1,5 @@
 import json
+import os
 import logging
 import re
 import unicodedata
@@ -219,6 +220,12 @@ app.add_middleware(
   allow_methods=["POST"],
   allow_headers=["Content-Type"],
 )
+
+
+@app.get("/health")
+async def health():
+  # Commit em execução (o Render injeta RENDER_GIT_COMMIT): confirma o deploy automático.
+  return {"status": "ok", "commit": os.environ.get("RENDER_GIT_COMMIT", "local")[:7]}
 
 
 @app.post("/api/search")
